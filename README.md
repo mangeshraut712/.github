@@ -1,0 +1,11 @@
+# Community health and sponsorship
+
+This repository holds the default GitHub Sponsors configuration for [Mangesh Raut](https://github.com/mangeshraut712).
+
+## Maintaining the sponsor link
+
+Check the funding file when the sponsor button points to the wrong account. Repository-specific funding files take precedence.
+
+[Funding settings](FUNDING.yml) · [Workflow configuration](.github/workflows)
+
+Open the [sponsor page](https://github.com/sponsors/mangeshraut712) to verify the destination before changing the account in `FUNDING.yml`.
