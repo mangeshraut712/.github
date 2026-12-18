@@ -9,3 +9,5 @@ Check the funding file when the sponsor button points to the wrong account. Repo
 [Funding settings](FUNDING.yml) · [Workflow configuration](.github/workflows)
 
 Open the [sponsor page](https://github.com/sponsors/mangeshraut712) to verify the destination before changing the account in `FUNDING.yml`.
+
+[Repository guide](REPOSITORY_GUIDE.md) · [Contributing](CONTRIBUTING.md) · [Agent instructions](AGENTS.md)
