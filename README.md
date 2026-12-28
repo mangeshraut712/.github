@@ -1,6 +1,12 @@
 # Community health and sponsorship
 
-This repository holds the default GitHub Sponsors configuration for [Mangesh Raut](https://github.com/mangeshraut712).
+This repository holds shared contributor resources and the default GitHub Sponsors configuration for [Mangesh Raut](https://github.com/mangeshraut712).
+
+## Contributor defaults
+
+[Getting help](SUPPORT.md) · [Bug report form](.github/ISSUE_TEMPLATE/bug.yml) · [Pull request template](PULL_REQUEST_TEMPLATE.md)
+
+These are fallbacks for repositories without the corresponding files. A repository with its own issue templates or configuration keeps its own chooser. See [GitHub’s default file rules](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file).
 
 ## Maintaining the sponsor link
 

@@ -1,0 +1,46 @@
+name: Bug report
+description: Show how to reproduce an unexpected result.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search open and closed issues first. If you found the same problem, add any new evidence there.
+        For sensitive reports, use the project's private reporting instructions.
+        Replace real names, credentials and private data with sample values.
+  - type: input
+    id: environment
+    attributes:
+      label: Version and environment
+      description: Include the release or commit and the browser, runtime or operating system involved. If the version is unknown, describe where you ran it.
+      placeholder: "Example — desktop demo, Chrome on macOS"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: Start from a known state. Include a small sample input or fixture if needed.
+      placeholder: |
+        1. Open the sample project.
+        2. Choose the second item.
+        3. Refresh the page.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: What happened instead?
+      description: Include the smallest relevant error or visible result. Check screenshots for personal information.
+    validations:
+      required: true
+  - type: textarea
+    id: regression
+    attributes:
+      label: When did this last work?
+      description: A previous version or a working comparison helps narrow the cause. Leave blank if unknown.
